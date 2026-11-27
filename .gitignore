@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+logs/
+data/
+assets/references/
+WhatsApp Image *.jpeg
+.DS_Store
+
+# ASPHODEL / GitHub hygiene - Designed By STA
+*.db
+*.db-*
+*.sqlite
+*.jsonl
+backups/
+snapshots/
+secrets/
+*.token
+*token*.txt

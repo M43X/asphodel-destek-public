@@ -1,0 +1,31 @@
+{
+  "name": "asphodel-destek",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ASPHODEL DESTEK - MicUp platformu icin profesyonel destek ve basvuru sistemi",
+  "author": "ASPHODEL - Designed By STA",
+  "license": "MIT",
+  "homepage": "https://github.com/M43X/asphodel-destek-public#readme",
+  "repository": { "type": "git", "url": "https://github.com/M43X/asphodel-destek-public.git" },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "probe": "node scripts/capability-probe.js",
+    "watch:interaction": "node scripts/interaction-watch.js",
+    "maintenance:on": "node scripts/maintenance.js on",
+    "maintenance:off": "node scripts/maintenance.js off",
+    "maintenance:status": "node scripts/maintenance.js",
+    "test": "node --test tests/*.test.js",
+    "test:all": "npm run test:unit && npm run probe",
+    "test:unit": "node --test tests/*.test.js",
+    "db:init": "node scripts/db-init.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ws": "^8.18.3"
+  }
+}
